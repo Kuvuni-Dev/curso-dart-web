@@ -1,0 +1,74 @@
+[
+  {
+    "titulo": "Hola Mundo",
+    "descripcion": "Primer programa en Dart: salida por consola y estructura básica",
+    "archivo": "holamundo.dart",
+    "icono": "👋"
+  },
+  {
+    "titulo": "Variables y Tipos",
+    "descripcion": "Tipos de datos, var, final, const y null safety",
+    "archivo": "ejemplo1.dart",
+    "icono": "📦"
+  },
+  {
+    "titulo": "Strings y Control de Flujo",
+    "descripcion": "Interpolación de strings, if/else, switch y bucles",
+    "archivo": "ejemplo2.dart",
+    "icono": "🔀"
+  },
+  {
+    "titulo": "Funciones Básicas",
+    "descripcion": "Declaración de funciones, parámetros y retorno de valores",
+    "archivo": "ejemplo3_1.dart",
+    "icono": "⚙️"
+  },
+  {
+    "titulo": "Funciones Avanzadas",
+    "descripcion": "Funciones anónimas, arrow functions y funciones de orden superior",
+    "archivo": "ejemplo3_2.dart",
+    "icono": "🚀"
+  },
+  {
+    "titulo": "Listas y Colecciones",
+    "descripcion": "List, operaciones con listas y colecciones en Dart",
+    "archivo": "ejemplo4_listas.dart",
+    "icono": "📋"
+  },
+  {
+    "titulo": "RegEx y Patrones",
+    "descripcion": "Expresiones regulares para buscar y transformar texto",
+    "archivo": "ejemplo4ARegEx.dart",
+    "icono": "🔍"
+  },
+  {
+    "titulo": "Sets y Maps",
+    "descripcion": "Conjuntos sin duplicados y mapas clave-valor en Dart",
+    "archivo": "ejemplo5SetMaps.dart",
+    "icono": "🗂️"
+  },
+  {
+    "titulo": "Enums y Otros Tipos",
+    "descripcion": "Enumeraciones, records y tipos avanzados de Dart",
+    "archivo": "ejemplo6EnumYOtros.dart",
+    "icono": "🏷️"
+  },
+  {
+    "titulo": "Funciones de Orden Superior",
+    "descripcion": "map, where, reduce, closures y programación funcional",
+    "archivo": "ejemplo7_funciones.dart",
+    "icono": "🧩"
+  },
+  {
+    "titulo": "Programación Orientada a Objetos",
+    "descripcion": "Clases, herencia, interfaces y mixins en Dart",
+    "archivo": "ejemplo8POO.dart",
+    "icono": "🏗️"
+  },
+  {
+    "titulo": "POO — Main de Demostración",
+    "descripcion": "Programa principal que ejercita los conceptos de POO del ejemplo 8",
+    "archivo": "eje8main.dart",
+    "icono": "▶️"
+  }
+]

@@ -1,0 +1,673 @@
+/* Kuvuni - Manual de Estilo v3 - Styles */
+
+/* ============================================
+   CSS VARIABLES - TOKENS
+   ============================================ */
+
+:root {
+  /* Light Mode */
+  --brand-yellow: #FFE14A;
+  --brand-black: #000000;
+  --brand-blue: #3EC7FF;
+  --brand-orange: #FF8A00;
+  --bg-light: #FAFAFA;
+  --surface-light: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --border-light: #E8E8E8;
+}
+
+body[data-theme="dark"] {
+  /* Dark Mode */
+  --bg-light: #0D0D0D;
+  --surface-light: #1A1A1A;
+  --text-primary: #FFFFFF;
+  --text-secondary: #B0B0B0;
+  --border-light: #2A2A2A;
+}
+
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg-light);
+  color: var(--text-primary);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+a {
+  color: var(--brand-blue);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--brand-orange);
+  text-decoration: underline;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3 {
+  font-family: 'Baloo 2', system-ui, sans-serif;
+  margin: 1.5rem 0 0.75rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+h4 {
+  font-family: 'Baloo 2', sans-serif;
+  font-size: 1.1rem;
+  margin: 1rem 0 0.75rem;
+  color: var(--brand-black);
+}
+
+p {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+small {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* ============================================
+   SKIP LINK (Accessibility)
+   ============================================ */
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--brand-yellow);
+  color: var(--brand-black);
+  padding: 0.75rem 1.5rem;
+  z-index: 100;
+  border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  background: var(--surface-light);
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 48px;
+  width: auto;
+}
+
+.brand-name {
+  font-family: 'Baloo 2', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.brand-sub {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ============================================
+   THEME TOGGLE
+   ============================================ */
+
+.theme-control {
+  display: flex;
+  align-items: center;
+}
+
+.theme-switch-input {
+  display: none;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: #000000;
+  border: 3px solid var(--brand-black);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  user-select: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  color: #FFFFFF;
+}
+
+.theme-toggle:hover {
+  background: var(--brand-yellow);
+  border-color: var(--brand-black);
+  color: #000000;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 2px;
+}
+
+.theme-toggle.on {
+  background: var(--brand-blue);
+  border-color: var(--brand-black);
+  color: #FFFFFF;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+
+.hero {
+  margin-bottom: 3rem;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, #FFE70B 0%, #FFD700 15%, #FFC300 35%, #FF9500 70%, #FF6B35 100%);
+  border-radius: 0;
+  color: #000000;
+  text-align: center;
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 200px;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="50" r="40" fill="%23FFD700"/><circle cx="50" cy="120" r="25" fill="%233EC7FF"/><circle cx="150" cy="130" r="20" fill="%233EC7FF"/></svg>') no-repeat center;
+  background-size: contain;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 2rem;
+  display: block;
+}
+
+.hero h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #000000;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* ============================================
+   SECTIONS
+   ============================================ */
+
+section {
+  margin-bottom: 3rem;
+}
+
+section h3 {
+  margin-top: 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--border-light);
+}
+
+section ul {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+}
+
+section li {
+  margin: 0.75rem 0;
+}
+
+section li strong {
+  color: var(--brand-orange);
+}
+
+/* ============================================
+   PALETTE / SWATCHES
+   ============================================ */
+
+.palette {
+  display: grid;
+  gap: 2rem;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  list-style: none;
+}
+
+.sw {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+  border-radius: 8px;
+  font-family: 'Cascadia Code', monospace;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid var(--border-light);
+  cursor: pointer;
+  transition: all 0.2s;
+  outline: none;
+  background: var(--bg);
+}
+
+.sw:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.sw:focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 2px;
+}
+
+.sw--text-dark {
+  color: #1a1a1a !important;
+}
+
+.sw--text-light {
+  color: #FFFFFF !important;
+}
+
+/* ============================================
+   COMPONENTS GRID
+   ============================================ */
+
+.components-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.component-card {
+  background: var(--surface-light);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s;
+}
+
+.component-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.component-card h4 {
+  margin-top: 0;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--brand-yellow);
+  color: var(--brand-black);
+}
+
+.btn-primary:hover {
+  background: #FFD700;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 225, 74, 0.3);
+}
+
+.btn-primary:disabled {
+  background: var(--border-light);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid var(--brand-blue);
+  color: var(--brand-blue);
+}
+
+.btn-secondary:hover {
+  background: var(--brand-blue);
+  color: var(--surface-light);
+}
+
+/* ============================================
+   BADGES
+   ============================================ */
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.badge-yellow {
+  background: var(--brand-yellow);
+  color: var(--brand-black);
+}
+
+.badge-blue {
+  background: var(--brand-blue);
+  color: var(--surface-light);
+}
+
+.badge-orange {
+  background: var(--brand-orange);
+  color: var(--surface-light);
+}
+
+/* ============================================
+   ALERTS
+   ============================================ */
+
+.alert {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid;
+  margin: 1rem 0;
+}
+
+.alert-icon {
+  font-size: 1.25rem;
+}
+
+.alert-info {
+  background: rgba(62, 199, 255, 0.1);
+  border-left-color: var(--brand-blue);
+}
+
+.alert-warning {
+  background: rgba(255, 138, 0, 0.1);
+  border-left-color: var(--brand-orange);
+}
+
+/* ============================================
+   CODE BLOCKS
+   ============================================ */
+
+pre {
+  background: var(--brand-black);
+  color: #00FF00;
+  padding: 1.5rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Cascadia Code', monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 1rem 0;
+}
+
+code {
+  font-family: 'Cascadia Code', monospace;
+}
+
+/* ============================================
+   TONE OF VOICE EXAMPLES
+   ============================================ */
+
+.tone-examples {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.tone-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  background: var(--surface-light);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.tone-row strong {
+  color: var(--brand-orange);
+}
+
+.tone-good {
+  border-left: 4px solid var(--brand-blue);
+}
+
+.tone-bad {
+  border-left: 4px solid #999;
+  opacity: 0.7;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.site-footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--border-light);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero {
+    padding: 2rem 1.5rem;
+    min-height: 400px;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-image {
+    max-width: 200px;
+  }
+
+  .components-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tone-row {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 1.5rem 1rem;
+  }
+
+  .site-header {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ============================================
+   DARK MODE ENHANCEMENTS
+   ============================================ */
+
+body[data-theme="dark"] .tone-row {
+  background: var(--surface-light);
+}
+
+body[data-theme="dark"] pre {
+  background: #111;
+  color: #0F0;
+}
+
+/* Swatches in dark mode: ensure contrast */
+body[data-theme="dark"] .sw {
+  border-color: var(--border-light);
+}
+
+body[data-theme="dark"] .sw[style*="#0D0D0D"],
+body[data-theme="dark"] .sw[style*="#1A1A1A"],
+body[data-theme="dark"] .sw[style*="#000000"] {
+  background: var(--surface-light) !important;
+  color: #FFFFFF !important;
+  border: 2px solid var(--border-light);
+}
+
+/* ============================================
+   ACCESSIBILITY UTILITIES
+   ============================================ */
+
+/* Focus visible for keyboard navigation */
+:focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 2px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

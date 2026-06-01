@@ -1,0 +1,86 @@
+[
+  {
+    "titulo": "Fundamentos de programación y lenguajes actuales",
+    "descripcion": "Base conceptual para empezar: lógica, estructuras, paradigmas y visión general de los lenguajes más usados.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_fundamentos_programacion_y_lenguajes.md"
+  },
+  {
+    "titulo": "Glosario técnico básico de programación",
+    "descripcion": "Diccionario práctico de términos clave para que el alumnado entienda y use correctamente el vocabulario técnico.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_glosario_programacion.md"
+  },
+  {
+    "titulo": "Manual completo de variables en Dart",
+    "descripcion": "Trabajo en profundidad sobre tipos, declaración y uso correcto de variables en ejercicios reales.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_dart_variables.md"
+  },
+  {
+    "titulo": "Manual de Dart completo",
+    "descripcion": "Recorrido integral por los bloques principales del lenguaje Dart con enfoque didáctico y progresivo.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_dart_completo.md"
+  },
+  {
+    "titulo": "Errores frecuentes en Dart y cómo solucionarlos",
+    "descripcion": "Guía de diagnóstico para identificar fallos comunes, entender su causa y aplicar soluciones claras.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_errores_frecuentes_dart.md"
+  },
+  {
+    "titulo": "Buenas prácticas y estilo en Dart",
+    "descripcion": "Normas de calidad para escribir código limpio, legible y mantenible desde las primeras prácticas.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_buenas_practicas_estilo_dart.md"
+  },
+  {
+    "titulo": "Consumo de APIs con Dart",
+    "descripcion": "Aprendizaje guiado de peticiones HTTP, parseo JSON, manejo de errores y organización del código de red.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_consumo_apis_dart.md"
+  },
+  {
+    "titulo": "Manual de la librería web en Dart",
+    "descripcion": "Referencia práctica para trabajar con DOM, eventos y utilidades web desde aplicaciones Dart.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_libreria_web_dart.md"
+  },
+  {
+    "titulo": "Manual de Git y GitHub",
+    "descripcion": "Flujo esencial de control de versiones para trabajo individual y colaborativo en proyectos del curso.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_git_github.md"
+  },
+  {
+    "titulo": "Manual de arquitectura limpia",
+    "descripcion": "Introducción aplicada a la separación de responsabilidades y diseño mantenible en proyectos reales.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "manual_arquitectura_limpia.md"
+  },
+  {
+    "titulo": "Guía de despliegue en Dart",
+    "descripcion": "Pasos para preparar, publicar y verificar aplicaciones Dart en entornos de producción.",
+    "icono": "",
+    "tipo": "md",
+    "archivo": "guia_despliegue_dart.md"
+  },
+  {
+    "titulo": "Flutter Cookbook Second Edition (PDF)",
+    "descripcion": "Libro con información adicional",
+    "icono": "",
+    "tipo": "pdf",
+    "archivo": "Libro1/9781803245430-FLUTTER_COOKBOOK_SECOND_EDITION.pdf"
+  }
+]

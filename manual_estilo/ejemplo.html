@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejemplo - Manual de estilo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Inter:wght@400;700&family=Cascadia+Code:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles-ejemplo.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <img src="images/base_transparente.png" alt="Kuvuni" class="logo" />
+      <div>
+        <h1 class="brand-name">Kuvuni</h1>
+        <p class="brand-sub">Manual de estilo </p>
+      </div>
+    </div>
+
+    <div class="theme-control">
+      <input class="theme-switch-input" type="checkbox" id="themeToggleCheckbox"
+        aria-label="Alternar tema claro y oscuro" />
+      <label id="themeToggleLabel" class="theme-toggle" for="themeToggleCheckbox" aria-hidden="true">🌙</label>
+    </div>
+  </header>
+
+  <main id="main" tabindex="0">
+    <section class="hero">
+      <div class="hero-content">
+        <img src="images/base_transparente.png" alt="Patito hacker con laptop" class="hero-image" />
+        <h2>Kuvuni.com</h2>
+        <p>Manual de estilo - kuvuni</p>
+      </div>
+    </section>
+
+    <section class="palette" aria-label="Paleta de colores">
+      <h3>Light mode - Tokens</h3>
+      <div class="swatches" role="list">
+        <div class="sw" role="img" aria-label="Fondo claro" style="--bg:#FAFAFA">#FAFAFA</div>
+        <div class="sw" role="img" aria-label="Superficie" style="--bg:#FFFFFF">#FFFFFF</div>
+        <div class="sw" role="img" aria-label="Texto primario" style="--bg:#1A1A1A">#1A1A1A</div>
+        <div class="sw" role="img" aria-label="Acento principal" style="--bg:#FFE14A">#FFE14A</div>
+        <div class="sw" role="img" aria-label="Acento secundario" style="--bg:#3EC7FF">#3EC7FF</div>
+        <div class="sw" role="img" aria-label="Acento action" style="--bg:#FF8A00">#FF8A00</div>
+      </div>
+
+      <h3>Dark mode - Tokens</h3>
+      <div class="swatches" role="list">
+        <div class="sw" role="img" aria-label="Fondo oscuro" style="--bg:#0D0D0D">#0D0D0D</div>
+        <div class="sw" role="img" aria-label="Superficie oscura" style="--bg:#1A1A1A">#1A1A1A</div>
+        <div class="sw" role="img" aria-label="Texto claro" style="--bg:#FFFFFF">#FFFFFF</div>
+        <div class="sw" role="img" aria-label="Acento principal" style="--bg:#FFE14A">#FFE14A</div>
+        <div class="sw" role="img" aria-label="Acento secundario" style="--bg:#3EC7FF">#3EC7FF</div>
+        <div class="sw" role="img" aria-label="Acento action" style="--bg:#FF8A00">#FF8A00</div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Mensajes motivadores</h3>
+      <ul class="messages">
+        <li>Compila, respira, repite y pregunta al patito.</li>
+        <li>Tu patito cree en ti.</li>
+        <li>Aprender tecnología no tiene por qué doler.</li>
+        <li>El código perfecto no existe, pero tu patito sí.</li>
+        <li>Si algo falla, el patito no te juzga: te acompaña.</li>
+        <li>Depura con calma, que el patito no tiene prisa.</li>
+        <li>Un error es solo una oportunidad para preguntar al patito.</li>
+        <li>Tu patito no duerme, pero confía en que tú sí.</li>
+        <li>Compila tus ideas, no tus miedos.</li>
+        <li>El patito no sabe todo, pero te escucha mejor que Stack Overflow.</li>
+        <li>Respira, guarda, y deja que el patito te mire con orgullo.</li>
+        <li>Aprender tecnología puede ser divertido si hay un patito cerca.</li>
+        <li>Tu patito cree en ti, incluso cuando el compilador no.</li>
+        <li>Si el código no compila, el patito te invita a un café.</li>
+        <li>El patito no se rinde, solo hace commit y sigue adelante.</li>
+        <li>Cuando el bug parece imposible, el patito lo ve como un reto.</li>
+        <li>Tu patito no tiene miedo del error 404.</li>
+        <li>El patito no llora, solo reinicia el servidor.</li>
+        <li>Si el código se rompe, el patito lo llama “arte abstracto”.</li>
+        <li>El patito no juzga tus variables, solo las pronuncia con cariño.</li>
+        <li>Cuando todo falla, el patito dice: “¿Probaste apagar y encender?”</li>
+        <li>El patito no duerme hasta que el bug se rinde.</li>
+        <li>Tu patito cree que cada error es una historia épica.</li>
+        <li>El patito no hace magia, pero su presencia mejora el código.</li>
+        <li>Si el compilador grita, el patito traduce con ternura.</li>
+        <li>El patito no necesita Wi‑Fi para creer en ti.</li>
+        <li>Cuando el código funciona, el patito aplaude con sus alas.</li>
+        <li>El patito no sabe de frameworks, pero domina la paciencia.</li>
+      </ul>
+    </section>
+
+    <footer class="site-footer">
+      <p>© Kuvuni — Manual de Estilos</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // Single robust theme + swatch script
+      const storageKey = 'kuvuni-theme';
+      const checkbox = document.getElementById('themeToggleCheckbox');
+      const label = document.getElementById('themeToggleLabel');
+      const swatches = () => Array.from(document.querySelectorAll('.sw'));
+
+      function hexFromStyle(sw) {
+        const s = sw.getAttribute('style') || '';
+        const m = s.match(/#([0-9A-Fa-f]{3,6})/);
+        return m ? ('#' + m[1]) : null;
+      }
+
+      function hexToRgb(hex) {
+        const h = hex.replace('#', '');
+        const full = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+        const bigint = parseInt(full, 16);
+        return { r: (bigint >> 16) & 255, g: (bigint >> 8) & 255, b: bigint & 255 };
+      }
+
+      function luminance(r, g, b) {
+        const srgb = [r, g, b].map(c => { c /= 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4) });
+        return 0.2126 * srgb[0] + 0.7152 * srgb[1] + 0.0722 * srgb[2];
+      }
+
+      function contrastRatio(l1, l2) {
+        const a = Math.max(l1, l2);
+        const b = Math.min(l1, l2);
+        return (a + 0.05) / (b + 0.05);
+      }
+
+      function bestTextClass(bgHex) {
+        const rgb = hexToRgb(bgHex);
+        const lum = luminance(rgb.r, rgb.g, rgb.b);
+        const whiteLum = 1.0;
+        const blackLum = 0.0;
+        const wc = contrastRatio(whiteLum, lum);
+        const bc = contrastRatio(lum, blackLum);
+        return wc > bc ? 'sw--text-light' : 'sw--text-dark';
+      }
+
+      function applySwatchClasses() {
+        swatches().forEach(sw => {
+          const hex = hexFromStyle(sw);
+          if (!hex) return;
+          sw.classList.remove('sw--text-light', 'sw--text-dark');
+          sw.classList.add(bestTextClass(hex));
+        });
+      }
+
+      function setTheme(theme) {
+        if (theme === 'dark') {
+          document.body.setAttribute('data-theme', 'dark');
+          if (checkbox) checkbox.checked = true;
+          if (label) label.classList.add('on');
+          if (label) label.textContent = '☀️';
+        } else {
+          document.body.removeAttribute('data-theme');
+          if (checkbox) checkbox.checked = false;
+          if (label) label.classList.remove('on');
+          if (label) label.textContent = '🌙';
+        }
+        applySwatchClasses();
+      }
+
+      // init
+      try {
+        const saved = localStorage.getItem(storageKey);
+        if (saved) setTheme(saved);
+        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) setTheme('dark');
+      } catch (e) {/* ignore */ }
+
+      applySwatchClasses();
+
+      if (checkbox) {
+        checkbox.addEventListener('change', function () {
+          const next = checkbox.checked ? 'dark' : 'light';
+          setTheme(next);
+          try { localStorage.setItem(storageKey, next); } catch (e) { }
+        });
+      }
+
+      // expose for debug
+      window.__kuvuni = { setTheme };
+    })();
+  </script>
+</body>
+
+</html>

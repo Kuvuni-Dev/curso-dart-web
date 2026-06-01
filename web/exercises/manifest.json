@@ -1,0 +1,88 @@
+[
+  {
+    "titulo": "Ejercicio 1 — Variables y Tipos",
+    "descripcion": "Practica la declaración de variables, tipos de datos básicos y null safety",
+    "nivel": "Básico",
+    "icono": "⭐",
+    "enunciado": "ejercicio1.md",
+    "solucion": "ejercicio1.dart",
+    "plantilla": "ejercicio1_template.dart"
+  },
+  {
+    "titulo": "Ejercicio 2 — Control de Flujo",
+    "descripcion": "Aplica if/else, switch, bucles for y while para resolver problemas",
+    "nivel": "Básico",
+    "icono": "⭐",
+    "enunciado": "ejercicio2.md",
+    "solucion": "ejercicio2.dart",
+    "plantilla": "ejercicio2_template.dart"
+  },
+  {
+    "titulo": "Ejercicio 3.1 — Strings y Funciones Básicas",
+    "descripcion": "Trabaja con cadenas de texto, interpolación y funciones simples",
+    "nivel": "Básico",
+    "icono": "⭐",
+    "enunciado": "ejercicio3_1.md",
+    "solucion": null
+  },
+  {
+    "titulo": "Ejercicio 4 — Listas y Colecciones",
+    "descripcion": "Crea y manipula listas, recórrelas y aplica operaciones funcionales",
+    "nivel": "Intermedio",
+    "icono": "⭐⭐",
+    "enunciado": "ejercicio4.md",
+    "solucion": "ejercicio4.dart",
+    "plantilla": "ejercicio4_template.dart"
+  },
+  {
+    "titulo": "Ejercicio 5 — Sets y Maps",
+    "descripcion": "Usa conjuntos y mapas para almacenar y consultar datos sin duplicados",
+    "nivel": "Intermedio",
+    "icono": "⭐⭐",
+    "enunciado": "ejercicio5.md",
+    "solucion": "ejercicio5.dart",
+    "plantilla": "ejercicio5_template.dart"
+  },
+  {
+    "titulo": "Ejercicio 7 — Funciones de Orden Superior",
+    "descripcion": "Practica map, where, reduce, closures y funciones como valores",
+    "nivel": "Avanzado",
+    "icono": "⭐⭐⭐",
+    "enunciado": "ejercicio7.md",
+    "solucion": "ejercicio7.dart",
+    "plantilla": "ejercicio7_template.dart"
+  },
+  {
+    "titulo": "POO 1 — Sistema de Biblioteca",
+    "descripcion": "Diseña un sistema de préstamos con clases, herencia e interfaces",
+    "nivel": "Avanzado",
+    "icono": "⭐⭐⭐",
+    "enunciado": "poo_biblioteca.md",
+    "solucion": "poo_biblioteca.dart",
+    "plantilla": "poo_biblioteca_template.dart"
+  },
+  {
+    "titulo": "POO 2 — Sistema de Empleados",
+    "descripcion": "Modela una empresa con jerarquía de empleados usando POO avanzada",
+    "nivel": "Avanzado",
+    "icono": "⭐⭐⭐",
+    "enunciado": "poo_empleados.md",
+    "solucion": null
+  },
+  {
+    "titulo": "POO 3 — Tienda Online",
+    "descripcion": "Implementa un carrito de compra con catálogo de productos y descuentos",
+    "nivel": "Avanzado",
+    "icono": "⭐⭐⭐",
+    "enunciado": "poo_tienda.md",
+    "solucion": null
+  },
+  {
+    "titulo": "POO 4 — Hotel y Reservas",
+    "descripcion": "Sistema de reservas de habitaciones con disponibilidad y facturación",
+    "nivel": "Avanzado",
+    "icono": "⭐⭐⭐",
+    "enunciado": "poo_hotel.md",
+    "solucion": null
+  }
+]

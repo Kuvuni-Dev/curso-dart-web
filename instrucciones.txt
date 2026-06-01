@@ -1,0 +1,5 @@
+dart create -t web mi_web
+
+cd mi_web
+dart pub global activate webdev
+webdev serve
