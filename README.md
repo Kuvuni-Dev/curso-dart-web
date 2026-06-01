@@ -1,24 +1,52 @@
-A bare-bones Dart web app.
+# Curso Dart Web
 
-Uses [`package:web`](https://pub.dev/packages/web)
-to interop with JS and the DOM.
+Repositorio de materiales y ejemplos del curso de Dart orientado a desarrollo web. La aplicación principal usa `package:web` para interactuar con el DOM y está organizada en componentes reutilizables para mostrar una interfaz educativa con secciones de documentación, ejemplos y ejercicios.
 
-## Running and building
+## Contenido
 
-To run the app,
-activate and use [`package:webdev`](https://dart.dev/tools/webdev):
+- Interfaz principal construida con componentes en `web/lib/components/`.
+- Ejemplos de Dart en `web/examples/`.
+- Ejercicios guiados en `web/exercises/`.
+- Documentación y manuales en `web/docs/`.
 
+## Requisitos
+
+- Dart SDK 3.12 o superior.
+- Extensión o entorno de ejecución para aplicaciones web de Dart.
+
+## Ejecutar en local
+
+Instala las dependencias del proyecto:
+
+```bash
+dart pub get
 ```
+
+Inicia el servidor de desarrollo:
+
+```bash
 dart pub global activate webdev
 webdev serve
 ```
 
-To build a production version ready for deployment,
-use the `webdev build` command:
+## Generar versión para producción
 
-```
+Para crear una compilación lista para publicar:
+
+```bash
 webdev build
 ```
 
-To learn how to interop with web APIs and other JS libraries,
-check out https://dart.dev/interop/js-interop.
+## Estructura principal
+
+- `web/main.dart`: punto de entrada de la aplicación.
+- `web/lib/`: lógica de renderizado y componentes visuales.
+- `web/examples/`: ejemplos prácticos para el curso.
+- `web/exercises/`: enunciados y soluciones de ejercicios.
+- `web/docs/`: manuales y documentación de apoyo.
+
+
+## Enlaces útiles
+
+- [Documentación de `package:web`](https://pub.dev/packages/web)
+- [Interoperabilidad con JavaScript en Dart](https://dart.dev/interop/js-interop)
